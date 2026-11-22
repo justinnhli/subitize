@@ -52566,7 +52566,7 @@ INSERT INTO offerings VALUES(31172,202702,2995,NULL,'1','The Project of Selfhood
 INSERT INTO offerings VALUES(31173,202702,2996,NULL,'1','Isn''t It Romantic? Romance Novels as the People''s Genre',4,16,16,16,0,6);
 INSERT INTO offerings VALUES(31174,202702,3280,NULL,'1','Rescued Books Club: Selections from the New York Review of Books Classics Series',4,10,16,6,0,0);
 INSERT INTO offerings VALUES(31175,202702,2998,NULL,'1','Gender, Sexuality and the Politics of Pleasure',4,16,16,16,0,4);
-INSERT INTO offerings VALUES(31176,202702,2999,NULL,'1','Rhetoric, Literacies, and Activism in Northeast Los Angeles',4,16,16,11,0,0);
+INSERT INTO offerings VALUES(31176,202702,2999,NULL,'1','Rhetoric, Literacies, and Activism in Northeast Los Angeles',4,15,16,11,0,0);
 INSERT INTO offerings VALUES(31177,202702,3000,NULL,'1','Representing Atrocity',4,16,16,14,0,6);
 INSERT INTO offerings VALUES(31178,202702,3000,NULL,'2','Representing Atrocity',4,16,16,15,0,4);
 INSERT INTO offerings VALUES(31179,202702,3281,NULL,'1','How Do We Know? Science, Evidence, and Uncertainty',4,17,16,15,-1,2);
@@ -52585,7 +52585,7 @@ INSERT INTO offerings VALUES(31191,202702,3006,NULL,'1','The Struggle for Human 
 INSERT INTO offerings VALUES(31192,202702,3006,NULL,'2','The Struggle for Human Dignity and Security in Contemporary Mexico',4,12,16,9,0,0);
 INSERT INTO offerings VALUES(31193,202702,3202,NULL,'1','Southern California Immigrant and Refugee Histories',4,16,16,16,0,2);
 INSERT INTO offerings VALUES(31195,202702,166,15330,'1','Beginning French II',4,16,18,0,0,0);
-INSERT INTO offerings VALUES(31196,202702,166,15330,'2','Beginning French II',4,13,18,0,0,0);
+INSERT INTO offerings VALUES(31196,202702,166,15330,'2','Beginning French II',4,14,18,0,0,0);
 INSERT INTO offerings VALUES(31197,202702,580,15332,'1','Intermediate Conversation II',1,4,99,0,0,0);
 INSERT INTO offerings VALUES(31198,202702,168,15338,'1','Intermediate French',4,8,18,0,0,0);
 INSERT INTO offerings VALUES(31199,202702,582,15339,'1','Introduction to Literary Analysis/Advanced Composition and Grammar',4,8,18,0,0,0);
@@ -52716,7 +52716,7 @@ INSERT INTO offerings VALUES(31330,202702,2558,15869,'1','Voice Class II',1,5,12
 INSERT INTO offerings VALUES(31331,202702,2707,15871,'1','Piano Class',1,6,6,0,0,0);
 INSERT INTO offerings VALUES(31332,202702,2707,15871,'2','Piano Class',1,6,6,0,0,2);
 INSERT INTO offerings VALUES(31333,202702,2707,15871,'3','Piano Class',1,6,6,0,0,1);
-INSERT INTO offerings VALUES(31334,202702,653,15863,'1','Topics in Jazz History',4,14,35,0,0,0);
+INSERT INTO offerings VALUES(31334,202702,653,15863,'1','Topics in Jazz History',4,13,35,0,0,0);
 INSERT INTO offerings VALUES(31335,202702,1715,15872,'1','Learning to Compose',4,17,20,10,0,0);
 INSERT INTO offerings VALUES(31336,202702,1076,15875,'1','Copyright, Originality, and Theft in American Popular Music',4,7,35,0,0,0);
 INSERT INTO offerings VALUES(31337,202702,259,15878,'1','College Chorus',1,18,60,0,0,0);
@@ -52995,7 +52995,7 @@ INSERT INTO offerings VALUES(31614,202702,1130,16170,'1','Introduction to Psycho
 INSERT INTO offerings VALUES(31615,202702,1130,16170,'2','Introduction to Psychology',4,29,30,18,0,11);
 INSERT INTO offerings VALUES(31616,202702,1130,16170,'3','Introduction to Psychology',4,26,30,17,0,0);
 INSERT INTO offerings VALUES(31617,202702,344,16173,'1','Methods in Psychological Science',4,24,25,1,0,4);
-INSERT INTO offerings VALUES(31618,202702,344,16173,'2','Methods in Psychological Science',4,17,25,0,0,0);
+INSERT INTO offerings VALUES(31618,202702,344,16173,'2','Methods in Psychological Science',4,16,25,0,0,0);
 INSERT INTO offerings VALUES(31619,202702,345,16174,'1','Statistics in Psychological Science',4,25,25,16,0,5);
 INSERT INTO offerings VALUES(31620,202702,347,16176,'1','Directed Research',2,0,5,0,0,0);
 INSERT INTO offerings VALUES(31621,202702,347,16176,'2','Directed Research',2,3,5,0,0,0);
@@ -53032,7 +53032,7 @@ INSERT INTO offerings VALUES(31651,202702,2938,16212,'1','Health Policy',4,24,25
 INSERT INTO offerings VALUES(31652,202702,2886,16214,'1','Epidemiology',4,23,25,0,0,0);
 INSERT INTO offerings VALUES(31653,202702,2887,NULL,'1','Epidemiology Laboratory',0,11,12,0,0,0);
 INSERT INTO offerings VALUES(31654,202702,2887,NULL,'2','Epidemiology Laboratory',0,12,12,0,0,0);
-INSERT INTO offerings VALUES(31656,202702,4424,16226,'1','Religion and Popular Culture in America',4,30,30,8,0,0);
+INSERT INTO offerings VALUES(31656,202702,4424,16226,'1','Religion and Popular Culture in America',4,29,30,8,0,0);
 INSERT INTO offerings VALUES(31657,202702,3319,16225,'1','The History of the Devil',4,30,30,6,-1,7);
 INSERT INTO offerings VALUES(31658,202702,1673,16235,'1','How to Live and Die Well in Buddhist Traditions',4,30,30,6,0,2);
 INSERT INTO offerings VALUES(31659,202702,4457,16249,'1','Sport and Religion',4,25,25,5,0,4);
