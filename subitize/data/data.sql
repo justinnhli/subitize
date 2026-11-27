@@ -52463,7 +52463,7 @@ INSERT INTO offerings VALUES(31052,202702,3836,15100,'1','Theory and Pedagogy of
 INSERT INTO offerings VALUES(31053,202702,3981,15101,'1','Writing Fellows Practicum',1,11,12,0,0,0);
 INSERT INTO offerings VALUES(31054,202702,2701,14926,'1','The Sickness unto Death: Selfhood and Despair in Literature and Philosophy',4,33,35,0,0,0);
 INSERT INTO offerings VALUES(31055,202702,2516,14945,'1','Meaning in a Material World: Lucretius On the Nature of Things',4,34,35,0,0,0);
-INSERT INTO offerings VALUES(31057,202702,1575,14962,'1','Literature, Culture, Self: Being in the Wor(l)d',4,24,25,0,0,1);
+INSERT INTO offerings VALUES(31057,202702,1575,14962,'1','Literature, Culture, Self: Being in the Wor(l)d',4,24,25,0,0,2);
 INSERT INTO offerings VALUES(31058,202702,2894,14976,'1','The Novel as Philosophy: Recollecting Lost Time',4,19,25,0,0,0);
 INSERT INTO offerings VALUES(31059,202702,3892,14987,'1','Popular Culture and Literary Traditions of Early Modern Japan',4,24,25,0,0,0);
 INSERT INTO offerings VALUES(31060,202702,2750,15001,'1','Contemporary Theory and Literature',4,5,12,0,0,0);
@@ -52503,7 +52503,7 @@ INSERT INTO offerings VALUES(31103,202702,2548,15081,'1','Social Justice Practic
 INSERT INTO offerings VALUES(31104,202702,120,15103,'1','International Relations: The Changing Rules of the Game',4,16,35,0,0,0);
 INSERT INTO offerings VALUES(31106,202702,1655,15104,'2','International Organizations',4,25,25,0,0,0);
 INSERT INTO offerings VALUES(31107,202702,2549,15105,'1','Introduction to Global Political Economy',4,17,25,0,0,0);
-INSERT INTO offerings VALUES(31108,202702,3902,15114,'1','Democracy and Development in South Asia',4,21,25,0,0,0);
+INSERT INTO offerings VALUES(31108,202702,3902,15114,'1','Democracy and Development in South Asia',4,22,25,0,0,0);
 INSERT INTO offerings VALUES(31109,202702,1213,15118,'1','Understanding Human Rights through Literature & Film II: Global Rights Debates',4,25,25,0,0,0);
 INSERT INTO offerings VALUES(31111,202702,3312,15143,'1','What Do Countries Want and Why?',4,22,25,0,0,0);
 INSERT INTO offerings VALUES(31112,202702,1696,15150,'1','The Global Politics of Climate and Energy',4,17,25,0,0,0);
@@ -52793,7 +52793,7 @@ INSERT INTO offerings VALUES(31408,202702,1254,15808,'4','Voice (One Hour)',0,1,
 INSERT INTO offerings VALUES(31409,202702,1254,15808,'5','Voice (One Hour)',1,0,16,0,0,0);
 INSERT INTO offerings VALUES(31410,202702,1254,15808,'6','Voice (One Hour)',0,0,16,0,0,0);
 INSERT INTO offerings VALUES(31411,202702,1255,15809,'1','Jazz and Commercial Voice (Half Hour)',1,1,16,0,0,0);
-INSERT INTO offerings VALUES(31412,202702,1255,15809,'2','Jazz and Commercial Voice (Half Hour)',0,0,16,0,0,1);
+INSERT INTO offerings VALUES(31412,202702,1255,15809,'2','Jazz and Commercial Voice (Half Hour)',0,1,16,0,0,1);
 INSERT INTO offerings VALUES(31413,202702,1256,15810,'1','Jazz and Commercial Voice (One Hour)',1,0,16,0,0,0);
 INSERT INTO offerings VALUES(31414,202702,1256,15810,'2','Jazz and Commercial Voice (One Hour)',0,0,16,0,0,0);
 INSERT INTO offerings VALUES(31415,202702,1257,15811,'1','Flute (Half Hour)',1,1,16,0,0,0);
@@ -52915,7 +52915,7 @@ INSERT INTO offerings VALUES(31531,202702,2561,15996,'1','Practical Ethics: Case
 INSERT INTO offerings VALUES(31532,202702,2799,16001,'1','Existentialist Philosophy',4,25,25,5,0,0);
 INSERT INTO offerings VALUES(31533,202702,2680,16007,'1','Knowledge and Power',4,20,25,4,0,0);
 INSERT INTO offerings VALUES(31534,202702,4408,16023,'1','Directed Research',2,5,5,0,0,0);
-INSERT INTO offerings VALUES(31535,202702,3817,16041,'1','Language and Thought',4,19,18,0,-12,7);
+INSERT INTO offerings VALUES(31535,202702,3817,16041,'1','Language and Thought',4,19,18,0,-12,8);
 INSERT INTO offerings VALUES(31536,202702,2682,16048,'1','Philosophy and Children',4,18,18,0,0,0);
 INSERT INTO offerings VALUES(31537,202702,313,15949,'1','Beginning Yoga',1,21,25,0,0,0);
 INSERT INTO offerings VALUES(31538,202702,313,15949,'2','Beginning Yoga',0,7,12,0,0,0);
