@@ -52529,11 +52529,11 @@ INSERT INTO offerings VALUES(31124,202702,132,15183,'2','Principles of Economics
 INSERT INTO offerings VALUES(31126,202702,2895,15187,'1','Sustainability Lab',2,19,25,0,0,0);
 INSERT INTO offerings VALUES(31127,202702,133,15190,'1','Accounting and Financial Analysis',4,9,25,0,0,0);
 INSERT INTO offerings VALUES(31128,202702,134,15191,'1','Intermediate Microeconomic Theory',4,20,20,0,0,0);
-INSERT INTO offerings VALUES(31129,202702,134,15191,'2','Intermediate Microeconomic Theory',4,20,20,0,0,0);
+INSERT INTO offerings VALUES(31129,202702,134,15191,'2','Intermediate Microeconomic Theory',4,18,20,0,0,0);
 INSERT INTO offerings VALUES(31130,202702,135,15192,'1','Intermediate Macroeconomic Theory',4,19,20,0,0,0);
 INSERT INTO offerings VALUES(31131,202702,135,15192,'2','Intermediate Macroeconomic Theory',4,20,20,0,0,0);
 INSERT INTO offerings VALUES(31132,202702,136,15193,'1','Applied Econometrics',4,17,20,0,0,0);
-INSERT INTO offerings VALUES(31133,202702,136,15193,'2','Applied Econometrics',4,16,20,0,0,0);
+INSERT INTO offerings VALUES(31133,202702,136,15193,'2','Applied Econometrics',4,18,20,0,0,0);
 INSERT INTO offerings VALUES(31134,202702,3551,15186,'1','Directed Research',2,0,2,0,0,0);
 INSERT INTO offerings VALUES(31135,202702,3551,15186,'3','Directed Research',0,0,1,0,0,0);
 INSERT INTO offerings VALUES(31136,202702,3551,15186,'4','Directed Research',0,1,1,0,0,0);
@@ -52583,12 +52583,12 @@ INSERT INTO offerings VALUES(31180,202702,3281,NULL,'2','How Do We Know? Science
 INSERT INTO offerings VALUES(31181,202702,3002,NULL,'1','Claiming Asian America',4,15,16,15,0,2);
 INSERT INTO offerings VALUES(31182,202702,3003,NULL,'1','Medicine and Narrative',4,15,16,15,0,5);
 INSERT INTO offerings VALUES(31183,202702,3003,NULL,'2','Medicine and Narrative',4,16,16,16,0,0);
-INSERT INTO offerings VALUES(31184,202702,3004,NULL,'1','Fatness',4,16,16,16,0,2);
+INSERT INTO offerings VALUES(31184,202702,3004,NULL,'1','Fatness',4,16,16,16,0,1);
 INSERT INTO offerings VALUES(31185,202702,3354,NULL,'1','Freedom Dreams in Black Newsprint',4,16,16,15,0,0);
 INSERT INTO offerings VALUES(31186,202702,3005,NULL,'1','The Chicago World''s Fair',4,15,16,14,0,0);
 INSERT INTO offerings VALUES(31187,202702,3198,NULL,'1','It''s Debatable!',4,16,16,16,0,3);
-INSERT INTO offerings VALUES(31188,202702,3199,NULL,'1','Love in Personal and Political Life',4,17,16,15,-1,7);
-INSERT INTO offerings VALUES(31189,202702,3200,NULL,'1','The Canine Mind',4,16,16,16,0,4);
+INSERT INTO offerings VALUES(31188,202702,3199,NULL,'1','Love in Personal and Political Life',4,17,16,15,-1,6);
+INSERT INTO offerings VALUES(31189,202702,3200,NULL,'1','The Canine Mind',4,16,16,16,0,3);
 INSERT INTO offerings VALUES(31190,202702,3201,NULL,'1','Islamophobia, Anti-Arab Racism, and Muslim Exceptionalism',4,14,16,13,0,0);
 INSERT INTO offerings VALUES(31191,202702,3006,NULL,'1','The Struggle for Human Dignity and Security in Contemporary Mexico',4,11,16,7,0,0);
 INSERT INTO offerings VALUES(31192,202702,3006,NULL,'2','The Struggle for Human Dignity and Security in Contemporary Mexico',4,12,16,9,0,0);
@@ -52635,7 +52635,7 @@ INSERT INTO offerings VALUES(31238,202702,4466,NULL,'1','Islam and Capitalism',4
 INSERT INTO offerings VALUES(31239,202702,4443,15512,'1','Crusades and Convivencia: Understanding the Medieval Mediterranean',4,11,25,0,0,0);
 INSERT INTO offerings VALUES(31240,202702,3112,15528,'1','Remembering the Conquest of Mexico',4,22,25,0,0,0);
 INSERT INTO offerings VALUES(31241,202702,198,15532,'1','Reproductive Justice Histories',4,12,25,0,0,0);
-INSERT INTO offerings VALUES(31242,202702,200,15536,'1','Topics in History: History of Indigenous Americans',4,3,25,0,0,0);
+INSERT INTO offerings VALUES(31242,202702,200,15536,'1','Topics in History: History of Indigenous Americans',4,2,25,0,0,0);
 INSERT INTO offerings VALUES(31243,202702,200,15536,'2','Topics in History: The Chinese and Their Revolutions',4,9,25,0,0,0);
 INSERT INTO offerings VALUES(31244,202702,201,15539,'1','History Colloquium: Southern California Histories',4,9,18,0,0,0);
 INSERT INTO offerings VALUES(31245,202702,4445,15557,'1','Africa and the Cold War',4,9,18,0,0,0);
@@ -52669,7 +52669,7 @@ INSERT INTO offerings VALUES(31272,202702,1179,15660,'1','Introduction to Latina
 INSERT INTO offerings VALUES(31273,202702,2343,15663,'1','Modern Latin America',4,21,30,1,0,0);
 INSERT INTO offerings VALUES(31274,202702,4290,15674,'1','Masculinities in Latina/o and Latin American Communities',4,14,25,0,0,0);
 INSERT INTO offerings VALUES(31275,202702,3220,15682,'1','Remembering the Conquest of Mexico',4,22,25,2,0,0);
-INSERT INTO offerings VALUES(31276,202702,3924,15686,'1','Central American Revolutions and Guerrilla Struggles',4,23,25,2,0,0);
+INSERT INTO offerings VALUES(31276,202702,3924,15686,'1','Central American Revolutions and Guerrilla Struggles',4,22,25,2,0,0);
 INSERT INTO offerings VALUES(31277,202702,3991,15698,'1','Latin American Populisms',4,13,18,1,0,0);
 INSERT INTO offerings VALUES(31278,202702,3925,15702,'1','Gender, Race, and Nationality in Latin American and Latinx Film',4,9,18,1,0,0);
 INSERT INTO offerings VALUES(31279,202702,857,15652,'1','Introduction to Linguistics',4,14,18,0,0,0);
@@ -52740,7 +52740,7 @@ INSERT INTO offerings VALUES(31345,202702,265,15883,'2','Jazz Ensemble',0,7,40,0
 INSERT INTO offerings VALUES(31346,202702,1239,15884,'1','Chamber Jazz',1,4,12,0,0,0);
 INSERT INTO offerings VALUES(31347,202702,1239,15884,'2','Chamber Jazz',1,3,12,0,0,0);
 INSERT INTO offerings VALUES(31348,202702,1239,15884,'3','Chamber Jazz',1,2,12,0,0,0);
-INSERT INTO offerings VALUES(31349,202702,1239,15884,'4','Chamber Jazz',0,10,12,0,0,0);
+INSERT INTO offerings VALUES(31349,202702,1239,15884,'4','Chamber Jazz',0,11,12,0,0,0);
 INSERT INTO offerings VALUES(31350,202702,266,15885,'1','Chamber Music',1,6,32,0,0,0);
 INSERT INTO offerings VALUES(31351,202702,266,15885,'2','Chamber Music',0,2,32,0,0,0);
 INSERT INTO offerings VALUES(31352,202702,267,15886,'1','Symphony Orchestra',1,24,60,0,0,0);
@@ -52987,7 +52987,7 @@ INSERT INTO offerings VALUES(31597,202702,330,16099,'2','American Politics and P
 INSERT INTO offerings VALUES(31598,202702,1553,16103,'1','Introduction to Political Theory',4,20,25,9,0,0);
 INSERT INTO offerings VALUES(31599,202702,332,16110,'1','Race and American Politics',4,20,25,0,0,0);
 INSERT INTO offerings VALUES(31600,202702,3317,16117,'1','Who Wins and Why? Electoral Systems in Comparative Perspective',4,25,25,0,0,3);
-INSERT INTO offerings VALUES(31601,202702,3929,16119,'1','Central American Revolutions and Guerrilla Struggles',4,23,25,0,0,0);
+INSERT INTO offerings VALUES(31601,202702,3929,16119,'1','Central American Revolutions and Guerrilla Struggles',4,22,25,0,0,0);
 INSERT INTO offerings VALUES(31602,202702,3318,16124,'1','What Do Countries Want and Why?',4,22,25,0,0,0);
 INSERT INTO offerings VALUES(31603,202702,4455,16125,'1','How Democracies Die',4,18,25,0,0,0);
 INSERT INTO offerings VALUES(31604,202702,719,16129,'1','Constitutional Law: Civil Rights and Civil Liberties',4,26,25,0,0,0);
@@ -53061,7 +53061,7 @@ INSERT INTO offerings VALUES(31673,202702,2361,16348,'1','Sociology of Law',4,15
 INSERT INTO offerings VALUES(31674,202702,380,16368,'1','Beginning Spanish I',4,17,18,0,0,0);
 INSERT INTO offerings VALUES(31675,202702,381,16369,'1','Beginning Spanish II',4,18,18,0,0,1);
 INSERT INTO offerings VALUES(31676,202702,381,16369,'2','Beginning Spanish II',4,17,18,0,0,2);
-INSERT INTO offerings VALUES(31677,202702,381,16369,'3','Beginning Spanish II',4,18,18,0,0,1);
+INSERT INTO offerings VALUES(31677,202702,381,16369,'3','Beginning Spanish II',4,19,18,0,0,0);
 INSERT INTO offerings VALUES(31678,202702,381,16369,'4','Beginning Spanish II',4,18,18,0,0,3);
 INSERT INTO offerings VALUES(31679,202702,381,16369,'5','Beginning Spanish II',4,15,18,0,0,0);
 INSERT INTO offerings VALUES(31680,202702,765,16372,'1','Intermediate Conversation II',1,6,99,0,0,0);
@@ -53110,7 +53110,7 @@ INSERT INTO offerings VALUES(31723,202702,785,16480,'1','Producing the Live Even
 INSERT INTO offerings VALUES(31724,202702,419,16482,'1','Playwriting',4,5,14,2,0,0);
 INSERT INTO offerings VALUES(31725,202702,421,16488,'1','Senior Seminar',4,4,12,0,0,0);
 INSERT INTO offerings VALUES(31726,202702,423,16490,'1','Environment and Society',4,23,25,9,0,0);
-INSERT INTO offerings VALUES(31727,202702,423,16490,'2','Environment and Society',4,24,25,0,0,0);
+INSERT INTO offerings VALUES(31727,202702,423,16490,'2','Environment and Society',4,25,25,0,0,0);
 INSERT INTO offerings VALUES(31728,202702,3350,16491,'1','Food, Energy, and Sustainability Team',1,8,25,0,0,0);
 INSERT INTO offerings VALUES(31729,202702,3916,16492,'1','Geographic Information Science I',4,13,25,0,0,0);
 INSERT INTO offerings VALUES(31730,202702,3921,NULL,'1','Geographic Information Science I Laboratory',0,8,16,0,0,0);
