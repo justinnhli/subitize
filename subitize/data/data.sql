@@ -52266,7 +52266,7 @@ INSERT INTO offerings VALUES(30844,202702,7,14549,'1','Introduction to East Asia
 INSERT INTO offerings VALUES(30845,202702,9,14551,'1','Global Modernism',4,29,35,7,0,0);
 INSERT INTO offerings VALUES(30846,202702,4018,14552,'1','Craft and Matter: Transcultural Art Production between Europe and China (1550?1800)',4,29,35,9,0,0);
 INSERT INTO offerings VALUES(30847,202702,3242,14555,'1','Ways of Looking and Making',4,18,25,3,0,0);
-INSERT INTO offerings VALUES(30848,202702,445,14564,'1','Photography, History and Power',4,27,25,8,-3,1);
+INSERT INTO offerings VALUES(30848,202702,445,14564,'1','Photography, History and Power',4,27,25,8,-2,1);
 INSERT INTO offerings VALUES(30849,202702,3014,14571,'1','Practicum in Art History',1,18,18,7,0,0);
 INSERT INTO offerings VALUES(30850,202702,4428,14573,'1','Photography and Liberation Movements',4,14,18,3,0,0);
 INSERT INTO offerings VALUES(30851,202702,2518,14575,'1','Gender and Art in Japan',4,13,18,5,0,0);
@@ -52309,7 +52309,7 @@ INSERT INTO offerings VALUES(30888,202702,3427,14661,'3','Directed Research',1,0
 INSERT INTO offerings VALUES(30889,202702,3427,14661,'4','Directed Research',1,0,5,0,0,0);
 INSERT INTO offerings VALUES(30890,202702,3427,14661,'5','Directed Research',1,0,5,0,0,0);
 INSERT INTO offerings VALUES(30891,202702,3427,14661,'6','Directed Research',1,0,5,0,0,0);
-INSERT INTO offerings VALUES(30892,202702,3427,14661,'7','Directed Research',1,0,5,0,0,0);
+INSERT INTO offerings VALUES(30892,202702,3427,14661,'7','Directed Research',1,1,5,0,0,0);
 INSERT INTO offerings VALUES(30893,202702,3427,14661,'8','Directed Research',1,1,5,0,0,0);
 INSERT INTO offerings VALUES(30894,202702,3427,14661,'9','Directed Research',1,0,5,0,0,0);
 INSERT INTO offerings VALUES(30895,202702,3427,14661,'10','Directed Research',1,0,5,0,0,0);
@@ -52560,7 +52560,7 @@ INSERT INTO offerings VALUES(31157,202702,1222,15294,'1','Modern British Literat
 INSERT INTO offerings VALUES(31158,202702,1223,15295,'1','American Literature',4,22,20,0,0,0);
 INSERT INTO offerings VALUES(31159,202702,4216,15302,'1','Literatures of Primitive Accumulation',4,10,18,0,0,0);
 INSERT INTO offerings VALUES(31160,202702,3923,15319,'1','Experimental Life Writing',4,11,14,0,0,0);
-INSERT INTO offerings VALUES(31161,202702,2988,NULL,'1','Black Internationalism: Black Freedom Beyond Borders',4,16,16,16,0,2);
+INSERT INTO offerings VALUES(31161,202702,2988,NULL,'1','Black Internationalism: Black Freedom Beyond Borders',4,16,16,15,0,2);
 INSERT INTO offerings VALUES(31162,202702,2989,NULL,'1','Critical Environmental Justice',4,16,16,15,0,3);
 INSERT INTO offerings VALUES(31163,202702,2990,NULL,'1','War and Memory in Japan?s Animated History',4,16,16,16,0,6);
 INSERT INTO offerings VALUES(31164,202702,2991,NULL,'1','Dancing with Technology',4,16,16,16,0,0);
@@ -52580,7 +52580,7 @@ INSERT INTO offerings VALUES(31177,202702,3000,NULL,'1','Representing Atrocity',
 INSERT INTO offerings VALUES(31178,202702,3000,NULL,'2','Representing Atrocity',4,16,16,15,0,4);
 INSERT INTO offerings VALUES(31179,202702,3281,NULL,'1','How Do We Know? Science, Evidence, and Uncertainty',4,17,16,15,-1,2);
 INSERT INTO offerings VALUES(31180,202702,3281,NULL,'2','How Do We Know? Science, Evidence, and Uncertainty',4,16,16,15,-1,1);
-INSERT INTO offerings VALUES(31181,202702,3002,NULL,'1','Claiming Asian America',4,15,16,15,0,2);
+INSERT INTO offerings VALUES(31181,202702,3002,NULL,'1','Claiming Asian America',4,14,16,14,0,2);
 INSERT INTO offerings VALUES(31182,202702,3003,NULL,'1','Medicine and Narrative',4,15,16,15,0,5);
 INSERT INTO offerings VALUES(31183,202702,3003,NULL,'2','Medicine and Narrative',4,16,16,16,0,0);
 INSERT INTO offerings VALUES(31184,202702,3004,NULL,'1','Fatness',4,16,16,16,0,1);
@@ -52589,7 +52589,7 @@ INSERT INTO offerings VALUES(31186,202702,3005,NULL,'1','The Chicago World''s Fa
 INSERT INTO offerings VALUES(31187,202702,3198,NULL,'1','It''s Debatable!',4,16,16,16,0,3);
 INSERT INTO offerings VALUES(31188,202702,3199,NULL,'1','Love in Personal and Political Life',4,17,16,15,-1,6);
 INSERT INTO offerings VALUES(31189,202702,3200,NULL,'1','The Canine Mind',4,16,16,16,0,4);
-INSERT INTO offerings VALUES(31190,202702,3201,NULL,'1','Islamophobia, Anti-Arab Racism, and Muslim Exceptionalism',4,14,16,13,0,0);
+INSERT INTO offerings VALUES(31190,202702,3201,NULL,'1','Islamophobia, Anti-Arab Racism, and Muslim Exceptionalism',4,15,16,13,0,0);
 INSERT INTO offerings VALUES(31191,202702,3006,NULL,'1','The Struggle for Human Dignity and Security in Contemporary Mexico',4,11,16,7,0,0);
 INSERT INTO offerings VALUES(31192,202702,3006,NULL,'2','The Struggle for Human Dignity and Security in Contemporary Mexico',4,12,16,9,0,0);
 INSERT INTO offerings VALUES(31193,202702,3202,NULL,'1','Southern California Immigrant and Refugee Histories',4,16,16,16,0,2);
@@ -52624,7 +52624,7 @@ INSERT INTO offerings VALUES(31226,202702,2705,15434,'1','The Sickness unto Deat
 INSERT INTO offerings VALUES(31227,202702,186,15446,'1','Elementary Greek',4,15,25,0,0,0);
 INSERT INTO offerings VALUES(31228,202702,187,15449,'1','Topics in Classical Philology (Greek)',4,7,25,0,0,0);
 INSERT INTO offerings VALUES(31230,202702,4441,15478,'1','History of Science from Antiquity to 1700',4,32,35,5,0,0);
-INSERT INTO offerings VALUES(31231,202702,611,15481,'1','Modern Latin America',4,22,30,3,0,0);
+INSERT INTO offerings VALUES(31231,202702,611,15481,'1','Modern Latin America',4,21,30,3,0,0);
 INSERT INTO offerings VALUES(31232,202702,848,15485,'1','The Modern Middle East',4,15,35,5,0,0);
 INSERT INTO offerings VALUES(31233,202702,848,15485,'2','The Modern Middle East',4,14,35,5,0,0);
 INSERT INTO offerings VALUES(31234,202702,3489,15489,'1','Directed Research',2,8,5,0,0,0);
@@ -52666,10 +52666,10 @@ INSERT INTO offerings VALUES(31269,202702,228,15623,'1','Elementary Latin',4,14,
 INSERT INTO offerings VALUES(31270,202702,856,15626,'1','Topics in Classical Philology (Latin)',4,5,25,0,0,0);
 INSERT INTO offerings VALUES(31271,202702,2517,15633,'1','Meaning in a Material World: Lucretius On the Nature of Things',5,0,18,0,0,0);
 INSERT INTO offerings VALUES(31272,202702,1179,15660,'1','Introduction to Latina/o and Latin American Studies',4,12,25,3,0,0);
-INSERT INTO offerings VALUES(31273,202702,2343,15663,'1','Modern Latin America',4,22,30,1,0,0);
+INSERT INTO offerings VALUES(31273,202702,2343,15663,'1','Modern Latin America',4,21,30,1,0,0);
 INSERT INTO offerings VALUES(31274,202702,4290,15674,'1','Masculinities in Latina/o and Latin American Communities',4,14,25,0,0,0);
 INSERT INTO offerings VALUES(31275,202702,3220,15682,'1','Remembering the Conquest of Mexico',4,22,25,2,0,0);
-INSERT INTO offerings VALUES(31276,202702,3924,15686,'1','Central American Revolutions and Guerrilla Struggles',4,22,25,2,0,0);
+INSERT INTO offerings VALUES(31276,202702,3924,15686,'1','Central American Revolutions and Guerrilla Struggles',4,23,25,2,0,0);
 INSERT INTO offerings VALUES(31277,202702,3991,15698,'1','Latin American Populisms',4,13,18,1,0,0);
 INSERT INTO offerings VALUES(31278,202702,3925,15702,'1','Gender, Race, and Nationality in Latin American and Latinx Film',4,9,18,1,0,0);
 INSERT INTO offerings VALUES(31279,202702,857,15652,'1','Introduction to Linguistics',4,14,18,0,0,0);
@@ -52770,7 +52770,7 @@ INSERT INTO offerings VALUES(31377,202702,1717,15932,'1','Theory and Practice of
 INSERT INTO offerings VALUES(31378,202702,2352,NULL,'1','Theory and Practice of Music IV Musicianship',0,15,18,0,0,0);
 INSERT INTO offerings VALUES(31380,202702,3677,15936,'1','Directed Research in Music',2,0,5,0,0,0);
 INSERT INTO offerings VALUES(31381,202702,292,15940,'1','Senior Production Comprehensives Preparation',2,8,18,0,0,0);
-INSERT INTO offerings VALUES(31382,202702,1243,15798,'1','Classical Guitar Class (Beginning)',1,1,16,1,0,0);
+INSERT INTO offerings VALUES(31382,202702,1243,15798,'1','Classical Guitar Class (Beginning)',1,2,16,1,0,0);
 INSERT INTO offerings VALUES(31383,202702,1244,15799,'1','Classical Guitar Class (Intermediate)',1,1,16,1,0,0);
 INSERT INTO offerings VALUES(31384,202702,1245,15800,'1','Alexander Technique Class',1,3,20,0,0,0);
 INSERT INTO offerings VALUES(31385,202702,2503,15801,'1','Ukulele Class',1,0,16,0,0,0);
@@ -52987,7 +52987,7 @@ INSERT INTO offerings VALUES(31597,202702,330,16099,'2','American Politics and P
 INSERT INTO offerings VALUES(31598,202702,1553,16103,'1','Introduction to Political Theory',4,19,25,8,0,0);
 INSERT INTO offerings VALUES(31599,202702,332,16110,'1','Race and American Politics',4,20,25,0,0,0);
 INSERT INTO offerings VALUES(31600,202702,3317,16117,'1','Who Wins and Why? Electoral Systems in Comparative Perspective',4,26,25,0,0,3);
-INSERT INTO offerings VALUES(31601,202702,3929,16119,'1','Central American Revolutions and Guerrilla Struggles',4,22,25,0,0,0);
+INSERT INTO offerings VALUES(31601,202702,3929,16119,'1','Central American Revolutions and Guerrilla Struggles',4,23,25,0,0,0);
 INSERT INTO offerings VALUES(31602,202702,3318,16124,'1','What Do Countries Want and Why?',4,22,25,0,0,0);
 INSERT INTO offerings VALUES(31603,202702,4455,16125,'1','How Democracies Die',4,18,25,0,0,0);
 INSERT INTO offerings VALUES(31604,202702,719,16129,'1','Constitutional Law: Civil Rights and Civil Liberties',4,26,25,0,0,0);
@@ -53044,7 +53044,7 @@ INSERT INTO offerings VALUES(31654,202702,2887,NULL,'2','Epidemiology Laboratory
 INSERT INTO offerings VALUES(31656,202702,4424,16226,'1','Religion and Popular Culture in America',4,29,30,8,0,0);
 INSERT INTO offerings VALUES(31657,202702,3319,16225,'1','The History of the Devil',4,30,30,6,-1,9);
 INSERT INTO offerings VALUES(31658,202702,1673,16235,'1','How to Live and Die Well in Buddhist Traditions',4,30,30,6,0,2);
-INSERT INTO offerings VALUES(31659,202702,4457,16249,'1','Sport and Religion',4,25,25,5,0,4);
+INSERT INTO offerings VALUES(31659,202702,4457,16249,'1','Sport and Religion',4,25,25,4,0,4);
 INSERT INTO offerings VALUES(31660,202702,4371,16254,'1','Islam and Capitalism',4,12,25,1,0,0);
 INSERT INTO offerings VALUES(31661,202702,976,16260,'1','Critical Approaches to the Study of Religion',4,11,25,0,0,0);
 INSERT INTO offerings VALUES(31662,202702,752,16284,'1','Elementary Russian II',4,7,25,0,0,0);
