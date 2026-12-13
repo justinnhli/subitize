@@ -545,6 +545,83 @@ def link_offerings_catalog(session=None):
 # lint functions
 
 
+
+def subsequence(seq1, seq2):
+    """Calculate the length of the longest common subsequence.
+
+    >>> subsequence('hello', 'hello')
+    5
+    >>> subsequence('hell', 'hello')
+    4
+    >>> subsequence('hello', 'world')
+    1
+    >>> subsequence('hello', 'dlrow')
+    2
+    >>> subsequence('Justin Ning Li', 'Justin Li')
+    9
+    """
+    if len(seq1) < len(seq2):
+        sseq = seq1
+        lseq = seq2
+    else:
+        sseq = seq2
+        lseq = seq1
+    prev_arr = len(lseq) * [0]
+    curr_arr = []
+    for char1 in sseq:
+        for j, char2 in enumerate(lseq):
+            increment = (1 if char1 == char2 else 0)
+            if j == 0:
+                curr_arr.append(increment + prev_arr[0])
+            else:
+                curr_arr.append(max(
+                    increment + prev_arr[j - 1],
+                    prev_arr[j],
+                    curr_arr[j - 1],
+                ))
+        prev_arr = curr_arr
+        curr_arr = []
+    return prev_arr[-1]
+
+
+def deduplicate():
+    people = {}
+    merges = {}
+    session = create_session()
+    skip_merge = False
+    for person2 in session.scalars(select(Person).order_by(Person.id)):
+        id2 = person2.id
+        sysname2 = person2.system_name
+        name2 = sysname2.lower()
+        merge = False
+        for name1, (id1, sysname1) in people.items():
+            name_len = min(len(name1), len(name2))
+            subseq_len = subsequence(name1, name2)
+            if subseq_len / name_len > 0.9:
+                response = input(f'{subseq_len / name_len:0.3f} ({subseq_len}/{name_len}) {sysname1} == {sysname2} (y/N/q)? ')
+                if not response or response.lower()[0] != 'y':
+                    continue
+                if response.lower()[0] != 'q':
+                    skip_merge = True
+                merges[id2] = (id1, sysname2, sysname1)
+                merge = True
+        if skip_merge:
+            break
+        if not merge:
+            people[name2] = (person2.id, sysname2)
+    if merges:
+        print()
+        for old_id, (new_id, old_name, new_name) in merges.items():
+            statement = (
+                select(OfferingInstructor)
+                .where(OfferingInstructor.instructor_id == old_id)
+            )
+            for joint in session.scalars(statement):
+                joint.instructor_id = new_id
+            print(f'{old_name} => {new_name}')
+        session.commit()
+
+
 def fix_preferred_names():
     session = create_session()
     # loop over system names
@@ -571,13 +648,8 @@ def fix_preferred_names():
 
 
 def delete_orphans():
-    """Delete unreferenced objects.
-
-    Arguments:
-        session (Session): The DB connection session.
-    """
+    """Delete unreferenced objects."""
     # pylint: disable=too-many-branches, too-many-statements
-
     session = create_session()
     # delete courses that have never been offered
     statement = select(Course).where(~(
@@ -666,9 +738,11 @@ def delete_orphans():
 
 def lint():
     """Remove any unused instances in the DB."""
+    deduplicate()
     fix_preferred_names()
     delete_orphans()
     dump()
+
 
 
 # cleanup functions
